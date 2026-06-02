@@ -1,0 +1,21 @@
+# Secretos — NUNCA en git
+.env
+
+# El .joblib SÍ se sube al repo para que Streamlit Cloud pueda cargarlo
+# (es pequeño, ~3 KB, y no contiene datos sensibles)
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
