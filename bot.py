@@ -178,7 +178,6 @@ def build_result_message(session: dict) -> str:
     disclaimer = (
         "⚠️ <b>AVISO CLÍNICO</b>\n"
         "Herramienta de apoyo. No reemplaza el criterio del especialista.\n"
-        f"Estudio: n=38 implantes / 20 pacientes (UDD, 2022–2025).\n"
         f"<i>Versión: Tier {ARTIFACT.get('tier', 0)}</i>"
     )
 
@@ -243,7 +242,7 @@ async def cmd_start(update: Update, ctx: ContextTypes.DEFAULT_TYPE) -> int:
         "Estima la probabilidad de falla de mini-implantes infracigomáticos (IZC) "
         "basado en características del paciente.\n\n"
         "⚠️ <b>Esta herramienta es de apoyo clínico. No reemplaza el criterio del "
-        "especialista.</b> Los resultados son orientativos y se basan en n=38 implantes.\n\n"
+        "especialista.</b> Los resultados son orientativos.\n\n"
         "Voy a hacerte <b>4 preguntas</b> sobre el paciente.",
         parse_mode=ParseMode.HTML,
     )
@@ -277,7 +276,7 @@ async def cmd_ayuda(update: Update, ctx: ContextTypes.DEFAULT_TYPE) -> None:
         "🔴 ALTO: falla estimada &gt; 35%\n\n"
         "<b>Estimado principal</b> (tabla Wilson): basado en los datos del estudio por categoría.\n"
         "<b>Estimado ajustado</b> (4 variables): incluye edad, sexo y biotipo. Exploratorio.\n\n"
-        "<b>IC 95%</b>: rango plausible de la probabilidad real dado el tamaño muestral (n=38).",
+        "<b>IC 95%</b>: rango plausible de la probabilidad real.",
         parse_mode=ParseMode.HTML,
     )
 
